@@ -1,0 +1,5 @@
+{
+  "name": "Hand Gesture Recognition AI",
+  "description": "An intuitive web application that uses a powerful AI model to accurately identify and classify hand gestures from user-uploaded images, enabling gesture-based interaction.",
+  "requestFramePermissions": []
+}

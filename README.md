@@ -1,2 +1,20 @@
-# -PRODIGY_Trackcode_04
-AI Hand Gesture Recognition Model – A computer vision and deep learning project that detects and classifies hand gestures in real-time using image processing and CNN models. It can be used for applications like human-computer interaction, sign language recognition, and gesture-based controls.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/drive/1esJJAiVeMpCbaujd2Nm3J4tc7hxNzmyZ
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
